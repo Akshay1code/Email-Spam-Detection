@@ -158,6 +158,3 @@ cd frontend
 npm run build
 ```
 
-## License
-
-Add the project license that matches your intended use before publishing to GitHub.
