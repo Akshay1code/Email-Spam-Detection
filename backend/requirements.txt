@@ -1,0 +1,11 @@
+beautifulsoup4
+Flask
+flask-cors
+imapclient
+numpy
+pyzmail36
+python-dotenv
+scikit-learn
+torch
+transformers
+websockets
